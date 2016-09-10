@@ -21,7 +21,7 @@ We start first with creating an object that cannot be saved to disk. This object
 
 ## Testing
 
- - [x] ❗ Write tests in Catch to test the functionality build into [`9f6a62`](https://github.com/abossenbroek/GeneralTree/commit/9f6a62ebfeef11c1bbbcf78bf6c38de14af48ef6) **done in:** [`03c709c`](https://github.com/abossenbroek/GeneralTree/commit/03c709c182803fade10e683b0b5cba197b767030) 
+ - [x] ❗ Write tests in Catch to test the functionality build into [`9f6a62`](https://github.com/abossenbroek/GeneralTree/commit/9f6a62ebfeef11c1bbbcf78bf6c38de14af48ef6) **done in:** [`03c709c`](https://github.com/abossenbroek/GeneralTree/commit/03c709c182803fade10e683b0b5cba197b767030)
 
 ## Challenges
 One of the key challenges to port the current implementation to C++ is that C++ requires to know the type of each value before storing it. For this reason we first seek to implement a tree where the key is an string.
@@ -43,9 +43,9 @@ The difficulty for more advanced key value storage is that a compare function is
 
  - [x] write test to verify whether nodes can be added under each other. Done in [`6027aa4`](https://github.com/abossenbroek/GeneralTree/commit/6027aa481ec48b8b36ed32f5f6cb0424f36c7373)
  - [x] improve function to ensure that a node has siblings. [`3c347d1`](https://github.com/abossenbroek/GeneralTree/commit/3c347d1b3bd847c20632469958ea2a0ba7f2c6d5)
- - [ ] write test that verify whether adding multiple siblings work.
- - [ ] write print function
+ - [x] write test that verify whether adding multiple siblings work. [`9c1f26e2`](https://github.com/abossenbroek/GeneralTree/commit/9c1f26e2865c794051f98e1067df6e58216261a0)
  - [ ] write R interface to addNode
+ - [ ] write print function
  - [ ] write R interface to find node and return value
  - [ ] write R interface to find node and return a node on which can be added
- - [ ] refactor methods
+ - [x] refactor methods [`1c3737`](https://github.com/abossenbroek/GeneralTree/commit/1c3737dc1281a3f9a7446fd5c38d4d0146ff81ca)
