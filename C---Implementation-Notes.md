@@ -1,5 +1,5 @@
- ❗ _This is currently work in progress_
- ❗ _The c++ representation of the tree cannot be saved to disk and will not be retained when restarting rsessions in RStudio_
+  * ❗ _This is currently work in progress_
+  * ❗ _The c++ representation of the tree cannot be saved to disk and will not be retained when restarting rsessions in RStudio_
 
 # Architecture
 The root node should remain a `R6` object. Instead of using a single object to represent every node on the tree, the data will be stored at the root level with hash tables. This way a considerable amount of time can be saved because memory access will be more straight forward.
