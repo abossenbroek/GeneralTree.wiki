@@ -1,4 +1,5 @@
-_This is currently work in progress_
+ ❗ _This is currently work in progress_
+ ❗ _The c++ representation of the tree cannot be saved to disk and will not be retained when restarting rsessions in RStudio_
 
 # Architecture
 The root node should remain a `R6` object. Instead of using a single object to represent every node on the tree, the data will be stored at the root level with hash tables. This way a considerable amount of time can be saved because memory access will be more straight forward.
@@ -26,7 +27,6 @@ We start first with creating an object that cannot be saved to disk. This object
 ## Challenges
 One of the key challenges to port the current implementation to C++ is that C++ requires to know the type of each value before storing it. For this reason we first seek to implement a tree where the key is an string.
 
- - [ ] implement data value as list or environment (chose for specific based on memory footprint)
  - [ ] decide whether to use `boost::variant` or `boost::any` to store data types
 
 ### Considerations
@@ -45,9 +45,12 @@ The difficulty for more advanced key value storage is that a compare function is
  - [x] improve function to ensure that a node has siblings. [`3c347d1`](https://github.com/abossenbroek/GeneralTree/commit/3c347d1b3bd847c20632469958ea2a0ba7f2c6d5)
  - [x] write test that verify whether adding multiple siblings work. [`9c1f26e2`](https://github.com/abossenbroek/GeneralTree/commit/9c1f26e2865c794051f98e1067df6e58216261a0)
  - [x] write R interface to addNode [`b53fdab4`](https://github.com/abossenbroek/GeneralTree/commit/b53fdab430f0111915922e703ba301b81a53016f)
- - [ ] write print function
+ - [ ]  ❗ write print function
  - [ ] write depth function
- - [ ] get child nodes function
+ - [ ]  ❗ write function that returns all the key values in a depth first fashion.
+ - [x] get child nodes function [`85d776a`](https://github.com/abossenbroek/GeneralTree/commit/85d776a8fea4f09c75d402e4049ef842ad74266d)
+ - [x] refactor `find_child` to `get_lchild` to make a clear distinction between `get_childeren` and `get_child`.[`d2433f4`](https://github.com/abossenbroek/GeneralTree/commit/d2433f48b7e74afc5fc4548c6704df440a27e173)
  - [x] write R interface to find node and return value [`b53fdab4`](https://github.com/abossenbroek/GeneralTree/commit/b53fdab430f0111915922e703ba301b81a53016f)
  - [ ] write R interface to find node and return a node on which can be added
+ - [ ] decide whether to move away from `boost::shared_ptr` to `std::shared_ptr` part of C++11. This would require moving to C++11.
  - [x] refactor methods [`1c3737`](https://github.com/abossenbroek/GeneralTree/commit/1c3737dc1281a3f9a7446fd5c38d4d0146ff81ca)
