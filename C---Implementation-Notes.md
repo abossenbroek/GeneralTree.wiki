@@ -16,7 +16,7 @@ by keeping a list of unique internal numbers we can keep the memory overhead to 
 ## Internal representation and Saving to disk
 We start first with creating an object that cannot be saved to disk. This object is a C++ pointer in R. This will permit to develop faster since we are not required to write `<>as()` and `wrap()` functions for each implementation. Once we settle on a final implementation we will write a function that permits to serialize the C++ object to a R object.
 
- - [x] Rewrite first try at C++ implementation 9f6a62ebfeef11c1bbbcf78bf6c38de14af48ef6 to `XPtr` see the [Rcpp post on this](http://romainfrancois.blog.free.fr/index.php?post/2010/01/08/External-pointers-with-Rcpp) **done in:** [`57e3b`](https://github.com/abossenbroek/GeneralTree/commit/57e3b7b343c60bab7888a03ef18cacdc3805323b)
+ - [x] Rewrite first try at C++ implementation [`9f6a62e`](https://github.com/abossenbroek/GeneralTree/commit/9f6a62ebfeef11c1bbbcf78bf6c38de14af48ef6) to `XPtr` see the [Rcpp post on this](http://romainfrancois.blog.free.fr/index.php?post/2010/01/08/External-pointers-with-Rcpp) **done in:** [`57e3b`](https://github.com/abossenbroek/GeneralTree/commit/57e3b7b343c60bab7888a03ef18cacdc3805323b)
  - [ ] ❕ write a function that serializes the C++ object to a R object.
 
 ## Testing
