@@ -16,12 +16,12 @@ by keeping a list of unique internal numbers we can keep the memory overhead to 
 ## Internal representation and Saving to disk
 We start first with creating an object that cannot be saved to disk. This object is a C++ pointer in R. This will permit to develop faster since we are not required to write `<>as()` and `wrap()` functions for each implementation. Once we settle on a final implementation we will write a function that permits to serialize the C++ object to a R object.
 
- - [x] Rewrite first try at C++ implementation 9f6a62ebfeef11c1bbbcf78bf6c38de14af48ef6 to `XPtr` see the [Rcpp post on this](http://romainfrancois.blog.free.fr/index.php?post/2010/01/08/External-pointers-with-Rcpp) **done in:** 57e3b7b343c60bab7888a03ef18cacdc3805323b
+ - [x] Rewrite first try at C++ implementation 9f6a62ebfeef11c1bbbcf78bf6c38de14af48ef6 to `XPtr` see the [Rcpp post on this](http://romainfrancois.blog.free.fr/index.php?post/2010/01/08/External-pointers-with-Rcpp) **done in:** [`57e3b`](https://github.com/abossenbroek/GeneralTree/commit/57e3b7b343c60bab7888a03ef18cacdc3805323b)
  - [ ] ❕ write a function that serializes the C++ object to a R object.
 
 ## Testing
 
- - [x] ❗ Write tests in Catch to test the functionality build into 9f6a62ebfeef11c1bbbcf78bf6c38de14af48ef6 **done in:** 03c709c182803fade10e683b0b5cba197b767030 
+ - [x] ❗ Write tests in Catch to test the functionality build into [`9f6a62`](https://github.com/abossenbroek/GeneralTree/commit/9f6a62ebfeef11c1bbbcf78bf6c38de14af48ef6) **done in:** [`03c709c`](https://github.com/abossenbroek/GeneralTree/commit/03c709c182803fade10e683b0b5cba197b767030) 
 
 ## Challenges
 One of the key challenges to port the current implementation to C++ is that C++ requires to know the type of each value before storing it. For this reason we first seek to implement a tree where the key is an string.
@@ -41,8 +41,8 @@ The difficulty for more advanced key value storage is that a compare function is
 
 # Tasks
 
- - [x] write test to verify whether nodes can be added under each other. Done in 6027aa481ec48b8b36ed32f5f6cb0424f36c7373
- - [x] improve function to ensure that a node has siblings. 3c347d1b3bd847c20632469958ea2a0ba7f2c6d5
+ - [x] write test to verify whether nodes can be added under each other. Done in [`6027aa4`](https://github.com/abossenbroek/GeneralTree/commit/6027aa481ec48b8b36ed32f5f6cb0424f36c7373)
+ - [x] improve function to ensure that a node has siblings. [`3c347d1`](https://github.com/abossenbroek/GeneralTree/commit/3c347d1b3bd847c20632469958ea2a0ba7f2c6d5)
  - [ ] write test that verify whether adding multiple siblings work.
  - [ ] write print function
  - [ ] write R interface to addNode
