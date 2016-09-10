@@ -44,8 +44,10 @@ The difficulty for more advanced key value storage is that a compare function is
  - [x] write test to verify whether nodes can be added under each other. Done in [`6027aa4`](https://github.com/abossenbroek/GeneralTree/commit/6027aa481ec48b8b36ed32f5f6cb0424f36c7373)
  - [x] improve function to ensure that a node has siblings. [`3c347d1`](https://github.com/abossenbroek/GeneralTree/commit/3c347d1b3bd847c20632469958ea2a0ba7f2c6d5)
  - [x] write test that verify whether adding multiple siblings work. [`9c1f26e2`](https://github.com/abossenbroek/GeneralTree/commit/9c1f26e2865c794051f98e1067df6e58216261a0)
- - [ ] write R interface to addNode
+ - [x] write R interface to addNode [`b53fdab4`](https://github.com/abossenbroek/GeneralTree/commit/b53fdab430f0111915922e703ba301b81a53016f)
  - [ ] write print function
- - [ ] write R interface to find node and return value
+ - [ ] write depth function
+ - [ ] get child nodes function
+ - [x] write R interface to find node and return value [`b53fdab4`](https://github.com/abossenbroek/GeneralTree/commit/b53fdab430f0111915922e703ba301b81a53016f)
  - [ ] write R interface to find node and return a node on which can be added
  - [x] refactor methods [`1c3737`](https://github.com/abossenbroek/GeneralTree/commit/1c3737dc1281a3f9a7446fd5c38d4d0146ff81ca)
