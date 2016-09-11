@@ -47,10 +47,14 @@ The difficulty for more advanced key value storage is that a compare function is
  - [x] write R interface to addNode [`b53fdab4`](https://github.com/abossenbroek/GeneralTree/commit/b53fdab430f0111915922e703ba301b81a53016f)
  - [ ]  ❗ write print function
  - [ ] write depth function
- - [ ]  ❗ write function that returns all the key values in a depth first fashion.
+ - [ ]  ❗ write function that returns all the key values in a depth first fashion
  - [x] get child nodes function [`85d776a`](https://github.com/abossenbroek/GeneralTree/commit/85d776a8fea4f09c75d402e4049ef842ad74266d)
  - [x] refactor `find_child` to `get_lchild` to make a clear distinction between `get_childeren` and `get_child`.[`d2433f4`](https://github.com/abossenbroek/GeneralTree/commit/d2433f48b7e74afc5fc4548c6704df440a27e173)
  - [x] write R interface to find node and return value [`b53fdab4`](https://github.com/abossenbroek/GeneralTree/commit/b53fdab430f0111915922e703ba301b81a53016f)
  - [ ] write R interface to find node and return a node on which can be added
+ - [ ] write function that returns all the child keys
+ - [ ] write function that returns all the sibling keys
+ - [ ] write function that returns all the child values
+ - [ ] write function that returns all the sibling values
  - [ ] decide whether to move away from `boost::shared_ptr` to `std::shared_ptr` part of C++11. This would require moving to C++11.
  - [x] refactor methods [`1c3737`](https://github.com/abossenbroek/GeneralTree/commit/1c3737dc1281a3f9a7446fd5c38d4d0146ff81ca)
